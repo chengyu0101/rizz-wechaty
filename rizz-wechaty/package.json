@@ -1,0 +1,17 @@
+{
+  "name": "rizz-wechaty",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "import": "node import_history.js"
+  },
+  "dependencies": {
+    "wechaty": "^1.20.0",
+    "wechaty-puppet-padlocal": "^0.2.22",
+    "openai": "^4.0.0",
+    "better-sqlite3": "^8.0.0",
+    "dotenv": "^16.0.0",
+    "p-queue": "^7.3.0",
+    "node-schedule": "^2.1.0"
+  }
+}
